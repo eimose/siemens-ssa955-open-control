@@ -11,6 +11,11 @@ Using any compatible **868.3 MHz 2-FSK RF transceiver**—such as a Semtech LoRa
 - **Standalone factory commissioning and re-pairing** to your own custom KNX-RF Domain Address
 - **Clean integration into Home Assistant**, MQTT, or any custom heating controller
 
+| Front / Top View | Side Profile (Valve Mount Collar) |
+| :---: | :---: |
+| ![Siemens SSA955 Front View](ssa955_docs_images/ssa955_front.jpg) | ![Siemens SSA955 Side Profile](ssa955_docs_images/ssa955_side_profile.jpg) |
+| *Siemens SSA955 868.3 MHz KNX-RF radiator actuator housing (`3 × AA` battery compartment under top cover).* | *Side profile showing the motorized drive body and radiator valve mounting collar.* |
+
 > [!NOTE]
 > **How This Document Is Structured**
 > - **Sections 1–4** are written for humans: hardware overview, choosing and configuring different 868.3 MHz RF technologies, system architecture, and pairing without Siemens hardware.
@@ -601,5 +606,5 @@ The tables below list **every single property** implemented inside stock `SSA955
 
 ## License & Disclaimer
 
-- **License:** This documentation is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE).
+- **License:** This documentation and its original photos are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE).
 - **Trademark & Non-Affiliation Disclaimer:** *Siemens* and *Synco Living* are trademarks of Siemens AG. This is an independent community hardware and protocol documentation project and is not affiliated with, endorsed by, or supported by Siemens AG.
